@@ -1,0 +1,25 @@
+  body {
+      background-color: crimson;
+
+  }
+
+  .spread {
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+
+  }
+
+  .spread span {
+      font-size: 64px;
+      color: white;
+      transition: all 0.3s ease-in-out;
+      cursor: pointer;
+      display: inline-block;
+  }
+
+  .spread span:hover {
+      transform: rotate(-10deg)scale(1.5)translateY(-15px);
+  }
